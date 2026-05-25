@@ -1,0 +1,21 @@
+{
+  "name": "cloudcli-token-cost-pro",
+  "version": "1.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Enhanced CloudCLI plugin for real-time Claude Code token cost tracking with LiteLLM live pricing",
+  "author": "strykereye2",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/strykereye2/cloudcli-token-cost-pro.git"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/node": "^20.0.0"
+  }
+}
